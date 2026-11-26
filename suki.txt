@@ -9,7 +9,7 @@ trojan://GHS4rDxd0ft9YS-ksLk1kmzE1ppvYkcG@78.159.250.189:443?type=tcp&headerType
 vless://6a8e26f5-6bec-4114-bea1-3d92a15910ba@194.55.239.81:8443?flow=&type=ws&path=/ws&security=tls&sni=ru.rushtaxi.ru&alpn=http/1.1&fp=firefox#AbidaT🍓
 trojan://GHS4rDxd0ft9YS-ksLk1kmzE1ppvYkcG@78.159.250.98:443?type=tcp&headerType=none&security=tls&sni=node228.overgroup.cloud&alpn=h2,http/1.1&fp=firefox#Muhtar✊🏻
 vless://6a8e26f5-6bec-4114-bea1-3d92a15910ba@178.248.236.193:9443?type=ws&path=/Jdo34RLds&security=tls&sni=node41.overcdn.ru&alpn=http/1.1&fp=firefox#Larisa🎁
-vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.103.4:443?flow=&type=ws&host=valves.fieldtap.link&path=/api/v1/valves/030a82375e/schedule&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#Black🌹
+vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.112.1:443?flow=&type=ws&host=slopes.slopecast.link&path=/api/v1/slopes/3429a91fa2/conditions&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#%F0%9F%87%B8%F0%9F%87%AABlank1🌹
 vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.112.1:443?flow=&type=ws&host=machines.washline.link&path=/api/v1/laundry/23b0775287/cycles&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#%F0%9F%87%AB%F0%9F%87%AEBlack2🌹
 vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.112.1:443?flow=&type=ws&host=pets.pawtrack.link&path=/api/v1/collars/c92ccb19e8/position&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#Black3🌹
 vless://6a8e26f5-6bec-4114-bea1-3d92a15910ba@95.163.251.97:443?type=grpc&mode=gun&serviceName=grpc&security=tls&sni=node227.rushtaxi.ru&alpn=h2,http/1.1&fp=firefox#Польша1
