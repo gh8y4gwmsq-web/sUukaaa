@@ -4,15 +4,10 @@
 #profile-web-page-url: https://t.me/SuetaVpna
 vmess://eyJhZGQiOiJyZW5kZXJlci1zdHJlYW0tMi0xMjYubWlycmEubm93IiwiYWxwbiI6ImgyIiwiZnAiOiJmaXJlZm94IiwiaG9zdCI6InJlbmRlcmVyLXN0cmVhbS0yLTEyNi5taXJyYS5ub3ciLCJpZCI6IjU3ZGZkN2U0LTUzN2QtNGM4ZC1iOTIwLTZmMTU1NWQ2Nzk1ZiIsIm5ldCI6IndzIiwicGF0aCI6IlwvYXBpXC92MVwvZ3B1LXN0cmVhbVwvc29ja2V0IiwicG9ydCI6IjQ0MyIsInBzIjoi0JTRj9C00Y8g0J7QvNCw0YAiLCJzY3kiOiJhdXRvIiwic25pIjoicmVuZGVyZXItc3RyZWFtLTItMTI2Lm1pcnJhLm5vdyIsInRscyI6InRscyJ9
 vmess://eyJhZGQiOiJyZW5kZXJlci1zdHJlYW0tNS0xMy5taXJyYS5ub3ciLCJhbHBuIjoiaDIiLCJmcCI6ImZpcmVmb3giLCJob3N0IjoicmVuZGVyZXItc3RyZWFtLTUtMTMubWlycmEubm93IiwiaWQiOiI4MGYzM2U3MC0yOGU4LTQ4MzYtOTQxZS04NmM4YmExYWIxM2EiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL2FwaVwvdjFcL2dwdS1zdHJlYW1cL3NvY2tldCIsInBvcnQiOiI0NDMiLCJwcyI6Ik9zbWFuIE9GIiwic2N5IjoiYXV0byIsInNuaSI6InJlbmRlcmVyLXN0cmVhbS01LTEzLm1pcnJhLm5vdyIsInRscyI6InRscyJ9
-vless://e3500e87-5802-4803-9e0e-ef506c2fe458@sub-edge-14-1g.whitenw.net:10454?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=qq&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326#Flagman1
-vless://e3500e87-5802-4803-9e0e-ef506c2fe458@sub-edge-11-1g.xrent.cloud:10451?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=qq&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326#Flagman2
 vless://6a8e26f5-6bec-4114-bea1-3d92a15910ba@95.163.251.97:443?type=grpc&mode=gun&serviceName=grpc&security=tls&sni=node227.rushtaxi.ru&alpn=h2,http/1.1&fp=firefox#Польша1
 vless://6a8e26f5-6bec-4114-bea1-3d92a15910ba@185.86.147.76:443?type=grpc&mode=gun&serviceName=grpc&security=tls&sni=node227.rushtaxi.ru&alpn=h2,http/1.1&fp=firefox#Польша2
 trojan://GHS4rDxd0ft9YS-ksLk1kmzE1ppvYkcG@78.159.250.172:443?type=tcp&headerType=none&security=tls&sni=node228.overgroup.cloud&alpn=h2,http/1.1&fp=firefox#Shamilov🥇
-trojan://GHS4rDxd0ft9YS-ksLk1kmzE1ppvYkcG@78.159.245.9:443?type=tcp&headerType=none&security=tls&sni=node228.overgroup.cloud&alpn=h2,http/1.1&fp=firefox#Batago✊🏻
 vless://6a8e26f5-6bec-4114-bea1-3d92a15910ba@194.55.239.81:8443?flow=&type=ws&path=/ws&security=tls&sni=ru.rushtaxi.ru&alpn=http/1.1&fp=firefox#AbidaT🍓
-trojan://GHS4rDxd0ft9YS-ksLk1kmzE1ppvYkcG@78.159.250.98:443?type=tcp&headerType=none&security=tls&sni=node228.overgroup.cloud&alpn=h2,http/1.1&fp=firefox#Muhtar✊🏻
-trojan://GHS4rDxd0ft9YS-ksLk1kmzE1ppvYkcG@78.159.245.9:443?type=tcp&headerType=none&security=tls&sni=node228.overgroup.cloud&alpn=h2,http/1.1&fp=firefox#Larisa⛔️
 vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.112.1:443?flow=&type=ws&host=slopes.slopecast.link&path=/api/v1/slopes/3429a91fa2/conditions&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#%F0%9F%87%B8%F0%9F%87%AABlank1🌹
 vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.112.1:443?flow=&type=ws&host=machines.washline.link&path=/api/v1/laundry/23b0775287/cycles&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#%F0%9F%87%AB%F0%9F%87%AEBlack2🌹
 vless://3f0a5d80-1a82-442d-ac9a-24ff64aaac9b@188.72.112.1:443?flow=&type=ws&host=pets.pawtrack.link&path=/api/v1/collars/c92ccb19e8/position&security=tls&sni=cdn.tracker.yandex.net&fp=firefox#Black3🌹
