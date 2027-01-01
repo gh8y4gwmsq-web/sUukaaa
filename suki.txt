@@ -2,10 +2,9 @@
 #profile-update-interval: 4
 #support-url: https://t.me/SuetaVpna
 #profile-web-page-url: https://t.me/SuetaVpna
-vmess://eyJhZGQiOiJyZW5kZXJlci1zdHJlYW0tMS04NzEubWlycmEubm93IiwiYWxwbiI6ImgyIiwiZnAiOiJmaXJlZm94IiwiaG9zdCI6InJlbmRlcmVyLXN0cmVhbS0xLTg3MS5taXJyYS5ub3ciLCJpZCI6IjE4ZDU0MWI1LWZlMTYtNGIzNy1iYmU4LWM1MWU5NzM3ZjI5YSIsIm5ldCI6IndzIiwicGF0aCI6IlwvYXBpXC92MVwvZ3B1LXN0cmVhbVwvcGhydWNucWFcL3NvY2tldCIsInBvcnQiOiI0NDMiLCJwcyI6Ikt1cmJhbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJyZW5kZXJlci1zdHJlYW0tMS04NzEubWlycmEubm93IiwidGxzIjoidGxzIn0=
+vmess://eyJhZGQiOiJlZGdlLnZveGEtM2QucnUiLCJhbHBuIjoiaDIiLCJmcCI6ImZpcmVmb3giLCJob3N0IjoiZWRnZS52b3hhLTNkLnJ1IiwiaWQiOiIxOGQ1NDFiNS1mZTE2LTRiMzctYmJlOC1jNTFlOTczN2YyOWEiLCJtb2RlIjoicGFja2V0LXVwIiwibmV0IjoieGh0dHAiLCJwYXRoIjoiXC9hcGlcL3YxXC93b3JrYmVuY2hcL21kd2VjcHNlamFcL2xheWVycyIsInBvcnQiOiI0NDMiLCJwcyI6Ikt1cmJhbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJlZGdlLnZveGEtM2QucnUiLCJ0bHMiOiJ0bHMifQ==
 trojan://aYjGaZaXCKbEHhbCVTHrg1YPhAgaUz4E@78.159.250.172:8443?type=tcp&headerType=none&security=tls&sni=node3.colorglad.com&alpn=h2,http/1.1&fp=firefox#Цахай Хасай
 trojan://aYjGaZaXCKbEHhbCVTHrg1YPhAgaUz4E@46.254.19.83:8443?type=tcp&headerType=none&security=tls&sni=node4.colorglad.com&alpn=h2,http/1.1&fp=firefox#Хасай Цахай
-trojan://q098MnuLZRHxpKCvvqaXDHKoj-FtwrF2@bridge.cxhub.su:333?type=tcp&headerType=none&security=reality&fp=firefox&sni=rw.durov.space&pbk=6cYDkXctEe1jhWL0rT32HvFINZ4Al9tOingnw2nubW8&sid=43dcff53849b81e6#Grok1
 vless://372a4d66-5289-4bd0-85bd-a2ec04908bf8@95.163.251.97:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=safari&sni=max.ru&pbk=J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs&sid=a20d3ed244c76426#Польша1
 vless://372a4d66-5289-4bd0-85bd-a2ec04908bf8@185.86.147.76:443?type=grpc&mode=gun&serviceName=grpc&security=tls&sni=node227.rushtaxi.ru&alpn=h2,http/1.1&fp=firefox#Польша2
 vless://372a4d66-5289-4bd0-85bd-a2ec04908bf8@194.55.239.83:8443?type=ws&path=/ws&security=tls&sni=ru.rushtaxi.ru&alpn=http/1.1&fp=firefox#GZMGMDV Murad
